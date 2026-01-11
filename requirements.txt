@@ -1,0 +1,9 @@
+torch
+torchvision
+diffusers
+transformers
+pillow
+sentence-transformers
+faiss-cpu
+numpy
+tqdm
